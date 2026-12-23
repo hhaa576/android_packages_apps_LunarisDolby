@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2023-25 Paranoid Android
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+
+    <!-- Expressive UI -->
+    <string name="dolby_credits">鸣谢</string>
+    <string name="dolby_more_options">更多选项</string>
+    <string name="dolby_save_preset">保存预设</string>
+    <string name="dolby_equalizer_summary">逐频段塑造你的专属音色</string>
+    <string name="dolby_advanced_summary">精细调整听感细节</string>
+
+    <!-- Dolby Atmos -->
+    <string name="dolby_title">杜比全景声</string>
+    <string name="dolby_summary">体验沉浸式音频</string>
+    <string name="dolby_enable">使用杜比全景声</string>
+    <string name="dolby_profile_title">选择情景模式</string>
+    <string name="dolby_preset">均衡器</string>
+    <string name="dolby_off">关闭</string>
+    <string name="dolby_on">开启</string>
+    <string name="dolby_low">低</string>
+    <string name="dolby_medium">中</string>
+    <string name="dolby_high">高</string>
+    <string name="dolby_max">最高</string>
+    <string name="dolby_unknown">未知</string>
+    <string name="dolby_on_with_profile">已开启（%1$s）</string>
+    <string name="dolby_category_settings">音频调节</string>
+    <string name="dolby_category_adv_settings">高级设置</string>
+    <string name="dolby_adv_settings_footer">选择其他情景模式以显示高级设置</string>
+    <string name="dolby_bass_enhancer">低音增强</string>
+    <string name="dolby_bass_level">低音强度</string>
+    <string name="dolby_bass_curve">低音曲线</string>
+    <string name="dolby_bass_curve_balanced">均衡</string>
+    <string name="dolby_bass_curve_sub_boost">超低音增强</string>
+    <string name="dolby_bass_curve_punch">冲击力</string>
+    <string name="dolby_treble_enhancer">高音增强</string>
+    <string name="dolby_treble_level">高音强度</string>
+    <string name="dolby_dialogue_enhancer">对白增强</string>
+    <string name="dolby_spk_virtualizer">扬声器虚拟环绕</string>
+    <string name="dolby_hp_virtualizer">耳机虚拟环绕</string>
+    <string name="dolby_volume_leveler">音量均衡</string>
+    <string name="dolby_bass_enhancer_summary">增强低频声音，让低音更深沉</string>  
+    <string name="dolby_treble_enhancer_summary">增强高频声音，让高音更清晰</string>
+    <string name="dolby_dialogue_enhancer_summary">提升人声和语音清晰度</string>  
+    <string name="dolby_spk_virtualizer_summary">通过扬声器营造虚拟环绕声</string>  
+    <string name="dolby_hp_virtualizer_summary">通过耳机营造虚拟环绕声</string>  
+    <string name="dolby_volume_leveler_summary">平衡音量，带来一致的聆听体验</string>  
+    <string name="dolby_connect_headphones">请连接耳机</string>
+    <string name="dolby_reset_all">重置情景模式</string>
+    <string name="dolby_reset_all_message">此操作会将所有情景模式恢复为出厂默认设置</string>
+    <string name="dolby_reset_all_toast">已重置所有情景模式</string>
+    <string name="dolby_hp_virtualizer_dolby_strength">虚拟环绕强度</string>
+    <string name="dolby_dialogue_enhancer_dolby_strength">对白增强强度</string>
+    <string name="dolby_notification_listener_label">杜比全景声服务</string>
+    <string name="loading">正在加载…</string>
+
+    <!-- Dolby profiles -->
+    <string name="dolby_profile_dynamic">动态</string>
+    <string name="dolby_profile_dynamic_summary">根据音频内容自动调整</string>
+    <string name="dolby_profile_video">电影/视频</string>
+    <string name="dolby_profile_music">音乐</string>
+    <string name="dolby_profile_game">游戏</string>
+    <string name="dolby_profile_work">工作</string>
+    <string name="dolby_profile_casual">休闲</string>
+    <string name="dolby_profile_mood">氛围</string>
+
+    <!-- Dolby equalizer presets -->
+    <string name="dolby_preset_default">原声（关闭）</string>
+    <string name="dolby_preset_rock">摇滚</string>
+    <string name="dolby_preset_jazz">爵士</string>
+    <string name="dolby_preset_pop">流行</string>
+    <string name="dolby_preset_classical">古典</string>
+    <string name="dolby_preset_hiphop">嘻哈</string>
+    <string name="dolby_preset_blues">蓝调</string>
+    <string name="dolby_preset_electronic">电子</string>
+    <string name="dolby_preset_country">乡村</string>
+    <string name="dolby_preset_dance">舞曲</string>
+    <string name="dolby_preset_metal">金属</string>
+    <string name="dolby_preset_acoustic">原声乐器</string>
+    <string name="dolby_preset_bass">低音增强</string>
+    <string name="dolby_preset_beats">节拍</string>
+    <string name="dolby_preset_clear">清澈通透</string>
+    <string name="dolby_preset_deep">深沉</string>
+    <string name="dolby_preset_dubstep">回响贝斯</string>
+    <string name="dolby_preset_hardstyle">硬派舞曲</string>
+    <string name="dolby_preset_movie">电影</string>
+    <string name="dolby_preset_rb">R&amp;B</string>
+    <string name="dolby_preset_vocal">人声增强</string>
+    <string name="dolby_preset_custom">自定义</string>
+    <string name="equalizer">均衡器</string>
+    <string name="advanced">高级</string>
+    <string name="home">主页</string>
+
+    <!-- Dolby equalizer UI -->
+    <string name="dolby_geq_slider_label_gain">增益</string>
+    <string name="dolby_geq_preset">预设</string>
+    <string name="dolby_geq_preset_name">预设名称</string>
+    <string name="dolby_geq_new_preset">新建预设</string>
+    <string name="dolby_geq_rename_preset">重命名预设</string>
+    <string name="dolby_geq_delete_preset">删除预设</string>
+    <string name="dolby_geq_delete_preset_prompt">要删除此预设吗？</string>
+    <string name="dolby_geq_reset_gains">重置增益</string>
+    <string name="dolby_geq_reset_gains_prompt">要将此预设恢复为默认值吗？</string>
+    <string name="dolby_geq_preset_name_exists">预设名称已存在！</string>
+    <string name="dolby_geq_preset_name_too_long">预设名称过长！</string>
+    <string name="band_mode_mismatch">频段模式不匹配</string>
+    <string name="frequency_response">频率响应</string>
+    <string name="locked">已锁定</string>
+    <string name="band_configuration">频段配置</string>
+    <string name="choose_equalizer_precision">选择均衡器精度：频段越多，调节越精细</string>
+    <string name="band_tuner">频段微调</string>
+    <string name="band_tuner_desc">逐个频段以 0.1 dB 为步长微调增益</string>
+    <string name="band_tuner_position">第 %1$d 个频段，共 %2$d 个</string>
+    <string name="band_tuner_label">频段 %1$d · %2$s</string>
+    <string name="band_tuner_previous">上一频段</string>
+    <string name="band_tuner_next">下一频段</string>
+    <string name="band_tuner_decrement">−0.1 dB</string>
+    <string name="band_tuner_reset">0 dB</string>
+    <string name="band_tuner_increment">+0.1 dB</string>
+
+    <!-- Dolby intelligent EQ -->
+    <string name="dolby_ieq">智能均衡器</string>
+    <string name="dolby_balanced">均衡</string>
+    <string name="dolby_warm">温暖</string>
+    <string name="dolby_detailed">细腻</string>
+    <string name="dolby_ieq_off_summary">使用当前情景模式，不启用智能均衡</string>
+    <string name="dolby_ieq_detailed_summary">突出细微之处，提升清晰度</string>
+    <string name="dolby_ieq_balanced_summary">保持低、中、高频均衡</string>
+    <string name="dolby_ieq_warm_summary">让声音更柔和、温暖</string>
+
+    <!-- Per-App Audio Profiles -->
+    <string name="app_profiles_title">分应用音频配置</string>
+    <string name="app_profiles_desc">为各个应用指定不同的音频配置，按内容类型优化音效</string>
+    <string name="app_profiles_search_hint">搜索应用…</string>
+    <string name="app_profiles_no_apps">未找到应用</string>
+    <string name="app_profiles_loading">正在加载应用…</string>
+    <string name="app_profiles_clear_all">清除所有应用配置</string>
+    <string name="app_profiles_clear_all_message">此操作会移除所有分应用配置，应用将使用默认配置</string>
+    <string name="app_profiles_manage">管理应用配置</string>
+    <string name="app_profiles_default">默认</string>
+    <string name="app_profiles_assigned">已指定：%1$s</string>
+    <string name="app_profiles_headphone_only">仅耳机/蓝牙模式</string>
+    <string name="app_profiles_headphone_only_description">仅在连接耳机或蓝牙音频设备时切换配置</string>
+    <string name="app_profiles_permission_required">需要权限</string>
+    <string name="app_profiles_permission_required_details">要根据当前应用自动切换配置，请在下一个界面中授予“使用情况访问权限”</string>
+    <string name="app_profiles_grant_permission">授予权限</string>
+    <string name="app_profiles_search_placeholder">搜索应用…</string>
+    <string name="app_profiles_no_apps_found">未找到应用</string>
+    <string name="app_profiles_retry">重试</string>
+    <string name="app_profiles_change">更改</string>
+    <string name="app_profiles_auto_switch">自动切换配置</string>
+    <string name="app_profiles_show_toasts">显示提示消息</string>
+
+    <!-- Preset Import/Export -->
+    <string name="preset_import_export">导入/导出预设</string>
+    <string name="preset_export_single">导出预设</string>
+    <string name="preset_import_single">导入预设</string>
+    <string name="preset_export_batch">导出所有预设</string>
+    <string name="preset_import_batch">导入多个预设</string>
+    <string name="preset_copy_clipboard">复制到剪贴板</string>
+    <string name="preset_paste_clipboard">从剪贴板粘贴</string>
+    <string name="preset_share">分享预设</string>
+    <string name="preset_export_success">预设导出成功</string>
+    <string name="preset_import_success">预设导入成功</string>
+    <string name="preset_export_failed">导出失败</string>
+    <string name="preset_import_failed">导入失败</string>
+
+    <!-- Notification Access -->
+    <string name="notification_access_required">需要通知访问权限</string>
+    <string name="notification_access_required_desc">启用通知访问权限，让杜比全景声保持后台运行并支持自动切换配置</string>
+    <string name="enable_notification_access">启用通知访问权限</string>
+    <string name="enable_notification_access_desc">启用通知访问权限，让杜比全景声保持后台运行并支持自动切换配置</string>
+    <string name="notification_access_permission_details">此权限允许杜比全景声：\n\n• 持续在后台运行\n• 自动切换音频配置\n• 监测前台应用\n\n不会读取或修改你的通知</string>
+    <string name="open_settings">打开设置</string>
+    <string name="cancel">取消</string>
+
+    <!--import export -->
+    <string name="import_export_presets">导入/导出预设</string>
+    <string name="import_presets">导入预设</string>
+    <string name="import_presets_description">从文件或剪贴板导入预设</string>
+    <string name="import_single_file">单个文件</string>
+    <string name="import_batch">批量</string>
+    <string name="import_from_clipboard">从剪贴板</string>
+    <string name="your_custom_presets">你的自定义预设</string>
+    <string name="processing">正在处理…</string>
+    <string name="batch_export">批量导出</string>
+    <string name="batch_export_description">要将全部 %1$s 个自定义预设导出到一个文件吗？</string>
+    <string name="export_all">全部导出</string>
+
+    <!-- Dolby mid enhancer -->
+    <string name="dolby_mid_enhancer">中音增强</string>
+    <string name="dolby_mid_level">中音强度</string>
+    <string name="dolby_mid_enhancer_summary">增强中频声音，让人声和乐器更清晰</string>
+
+    <!-- Per-device state memory -->
+    <string name="device_state_memory_title">分设备音频记忆</string>
+    <string name="device_state_memory_summary">记住每个音频设备（耳机、扬声器、蓝牙）的杜比设置</string>
+    <string name="device_state_memory_conflict_toast">分应用配置已停用：与分设备记忆不兼容</string>
+    <string name="device_state_memory_conflict_summary">⚠ 分设备记忆启用时不可用（两者冲突）</string>
+    <string name="app_profile_conflict_toast">分设备记忆已停用：与分应用配置不兼容</string>
+    <string name="app_profile_conflict_summary">⚠ 分应用配置启用时不可用（两者冲突）</string>
+    <string name="device_state_memory_section_title">音频设备记忆</string>
+
+    <!-- AutoEQ Profile -->
+    <string name="dolby_autoeq_title">应用 AutoEQ 配置</string>
+    <string name="dolby_autoeq_applied">已为 %1$s 应用 AutoEQ</string>
+    <string name="dolby_autoeq_preset_name">AutoEQ：%1$s</string>
+    <string name="dolby_autoeq_search_hint">搜索 8,000 多个配置…</string>
+    <string name="dolby_autoeq_currently_applied">当前已应用</string>
+    <string name="dolby_autoeq_clear">清除搜索内容</string>
+    <string name="dolby_autoeq_search">搜索</string>
+    <string name="dolby_autoeq_active">当前配置</string>
+    <string name="dolby_autoeq_selected">所选配置</string>
+    <string name="dolby_autoeq_no_results">未找到匹配的耳机配置</string>
+    <string name="dolby_autoeq_results_count">%1$d 个配置</string>
+
+    <!-- Expressive UI Additions -->
+    <string name="dolby_output_speaker">扬声器</string>
+    <string name="dolby_output_headphones">耳机</string>
+    <string name="dolby_disabled_title">杜比全景声已关闭</string>
+    <string name="dolby_disabled_advanced_summary">开启杜比全景声，即可自定义音频调节、音量均衡和空间音效</string>
+    <string name="dolby_enable_action">开启杜比全景声</string>
+    <string name="dolby_surround_virtualizer">虚拟环绕</string>
+    <string name="dolby_back">返回</string>
+    <string name="dolby_refresh">刷新</string>
+    <string name="dolby_close">关闭</string>
+    <string name="dolby_eq_view_curve">曲线</string>
+    <string name="dolby_eq_view_sliders">滑块</string>
+    <string name="dolby_eq_readonly_title">频率响应（只读）</string>
+    <string name="dolby_eq_drag_hint">拖动节点调整增益（±15 dB）</string>
+    <string name="dolby_eq_readonly_hint">切换频段模式或选择兼容的预设后即可编辑</string>
+    <string name="dolby_eq_switch_to_mode">切换到%1$s</string>
+    <string name="dolby_eq_bands_count">%1$d 个频段</string>
+    <string name="app_profiles_filter_all">全部（%1$d）</string>
+    <string name="app_profiles_filter_assigned">已指定（%1$d）</string>
+    <string name="app_profiles_subtitle">为每个应用自动匹配音频配置</string>
+    <string name="import_export_subtitle">备份、分享或恢复自定义均衡器预设</string>
+    <string name="import_export_empty_title">暂无自定义预设</string>
+    <string name="import_export_empty_desc">在均衡器中保存曲线或导入预设文件后，即可在此管理</string>
+</resources>
